@@ -4,18 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Montra Wife Hat ($MWH) — mwh.lat</title>
-  <meta name="description" content="Montra Wife Hat ($MWH) — Green candle energy, crisp white symbol, warm knit beanie. Zero utility, 100% iconic meme culture." />
+  <meta name="description" content="Montra Wife Hat ($MWH) — Hyperliquid mint knit energy on-chain. Zero utility, 100% liquid meme culture." />
+  <meta name="theme-color" content="#071615" />
   <link rel="canonical" href="https://mwh.lat/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://mwh.lat/" />
   <meta property="og:site_name" content="Montra Wife Hat ($MWH)" />
   <meta property="og:title" content="Montra Wife Hat ($MWH) — The Hat Stays On" />
-  <meta property="og:description" content="Green candle energy, crisp white symbol, warm knit beanie. Zero utility, 100% iconic meme culture." />
-  <meta property="og:image" content="https://mwh.lat/assets/mwh-logo.jpg" />
+  <meta property="og:description" content="Hyperliquid mint knit energy on-chain. Zero utility, 100% liquid meme culture." />
+  <meta property="og:image" content="https://mwh.lat/assets/mwh-logo.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Montra Wife Hat ($MWH) — The Hat Stays On" />
-  <meta name="twitter:description" content="Green candle energy, crisp white symbol, warm knit beanie. Zero utility, 100% iconic meme culture." />
-  <meta name="twitter:image" content="https://mwh.lat/assets/mwh-logo.jpg" />
+  <meta name="twitter:description" content="Hyperliquid mint knit energy on-chain. Zero utility, 100% liquid meme culture." />
+  <meta name="twitter:image" content="https://mwh.lat/assets/mwh-logo.png" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -23,15 +24,18 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div id="toast" class="toast" role="status" aria-live="polite">Contract copied! The hat stays on 🧶</div>
+  <div id="toast" class="toast" role="status" aria-live="polite">Contract copied! Hyperliquid mode on 🩵</div>
   <div id="confetti-container" class="confetti-container" aria-hidden="true"></div>
 
   <!-- Navbar -->
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand">
-        <img src="assets/mwh-logo.jpg" alt="$MWH Logo" class="brand-logo" />
-        <span class="brand-name" data-coin-name>Montra Wife Hat</span>
+        <img src="assets/mwh-logo.png" alt="$MWH Logo" class="brand-logo" />
+        <span class="brand-text">
+          <span class="brand-name" data-coin-name>Montra Wife Hat</span>
+          <span class="brand-ticker" data-coin-ticker>$MWH</span>
+        </span>
       </a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
@@ -43,7 +47,7 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="#" class="btn btn-sm btn-brown" data-link="telegram" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="#" class="btn btn-sm btn-ghost nav-tg" data-link="telegram" target="_blank" rel="noopener noreferrer">Telegram</a>
         <a href="#" class="btn btn-sm btn-primary" data-link="buy" target="_blank" rel="noopener noreferrer">Buy $MWH</a>
         <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">☰</button>
       </div>
@@ -55,7 +59,10 @@
       <a href="#how-to-buy">How to Buy</a>
       <a href="#roadmap">Roadmap</a>
       <a href="#faq">FAQ</a>
-      <a href="#" class="btn btn-primary" data-link="buy" target="_blank" rel="noopener noreferrer">Buy $MWH Now</a>
+      <div class="mobile-menu-ctas">
+        <a href="#" class="btn btn-ghost" data-link="telegram" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="#" class="btn btn-primary" data-link="twitter" target="_blank" rel="noopener noreferrer">𝕏 Twitter</a>
+      </div>
     </div>
   </header>
 
@@ -64,27 +71,30 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="pill-badge">🟢 Pure Green Candle Energy &bull; 0% Tax &bull; mwh.lat</div>
+          <div class="pill-badge">
+            <span class="live-dot"></span>
+            Hyperliquid Mint Edition &bull; 0% Tax &bull; mwh.lat
+          </div>
           <h1>
             <span data-coin-name>Montra Wife Hat</span><br />
-            Meet <span class="highlight" data-coin-ticker>$MWH</span>.
+            Meet <span class="highlight" data-coin-ticker>$MWH</span>
           </h1>
           <p class="hero-subtitle">
-            One bold white emblem. One cozy brown ribbed beanie. Infinite green candle energy. No bloated promises — just pure internet culture.
+            Deep obsidian teal, crisp white emblem, and that unmistakable mint knit beanie. Zero bloat, pure liquidity-grade meme culture.
           </p>
 
           <!-- Contract Address -->
           <div class="ca-box">
-            <span class="ca-label">CA:</span>
+            <span class="ca-label">CA</span>
             <code id="ca-text" class="ca-value">MWHxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxPUMP</code>
-            <button id="copy-ca-btn" class="btn btn-sm btn-dark" type="button">Copy</button>
+            <button id="copy-ca-btn" class="btn btn-sm btn-primary" type="button">Copy</button>
           </div>
 
           <div class="hero-ctas">
             <a href="#" class="btn btn-lg btn-primary" data-link="buy" target="_blank" rel="noopener noreferrer">
-              🟢 Buy $MWH
+              ⚡ Buy $MWH
             </a>
-            <a href="#" class="btn btn-lg btn-brown" data-link="chart" target="_blank" rel="noopener noreferrer">
+            <a href="#" class="btn btn-lg btn-ghost" data-link="chart" target="_blank" rel="noopener noreferrer">
               📈 Live Chart
             </a>
             <a href="#" class="btn btn-lg btn-ghost" data-link="twitter" target="_blank" rel="noopener noreferrer">
@@ -103,7 +113,7 @@
             </div>
             <div class="stat-chip">
               <span class="stat-num">100%</span>
-              <span class="stat-label">Green &amp; Knit</span>
+              <span class="stat-label">Mint Knit</span>
             </div>
           </div>
         </div>
@@ -113,27 +123,26 @@
           <div class="mascot-card">
             <div class="mascot-top-bar">
               <span class="status-dot"></span>
-              <span id="hat-rank" class="rank-pill">Vibe: Fresh Knit</span>
+              <span id="hat-rank" class="rank-pill">Vibe: Fresh Mint</span>
               <span class="boop-score">Taps: <strong id="boop-count">0</strong></span>
             </div>
 
             <button id="boop-btn" class="mascot-stage" type="button" aria-label="Tap Montra Wife Hat Logo">
               <div class="logo-frame">
-                <img id="mascot-img" class="mascot-img" src="assets/mwh-logo.jpg" alt="Montra Wife Hat ($MWH) Official Emblem" />
+                <img id="mascot-img" class="mascot-img" src="assets/mwh-logo.png" alt="Montra Wife Hat ($MWH) Hyperliquid Emblem" />
               </div>
-              <span class="boop-hint">👆 Tap the Beanie for Green Energy!</span>
+              <span class="boop-hint">👆 Tap the Mint Beanie!</span>
             </button>
 
-            <!-- Fun Vibe Presets -->
             <div class="vibe-switch" aria-label="Visual mode">
               <span class="vibe-label">Mode:</span>
-              <button class="vibe-btn active" type="button" data-filter="none">OG Green</button>
-              <button class="vibe-btn" type="button" data-filter="saturate(1.35) contrast(1.08)">Pump Mode</button>
-              <button class="vibe-btn" type="button" data-filter="sepia(0.32) contrast(1.06)">Cozy Knit</button>
-              <button class="vibe-btn" type="button" data-filter="hue-rotate(-14deg) brightness(0.95)">Deep Forest</button>
+              <button class="vibe-btn active" type="button" data-filter="none">Hyper Mint</button>
+              <button class="vibe-btn" type="button" data-filter="saturate(1.35) brightness(1.06)">Neon Glow</button>
+              <button class="vibe-btn" type="button" data-filter="contrast(1.18) brightness(0.95)">Obsidian</button>
+              <button class="vibe-btn" type="button" data-filter="hue-rotate(15deg) saturate(1.2)">Ice Aqua</button>
             </div>
 
-            <p id="hat-quote" class="mascot-quote">"Green background, brown beanie, white mark. Keep it simple."</p>
+            <p id="hat-quote" class="mascot-quote">"Obsidian depth, mint knit, white mark. Pure liquidity."</p>
           </div>
         </div>
       </div>
@@ -142,16 +151,16 @@
     <!-- Infinite Marquee -->
     <div class="marquee-wrap" aria-hidden="true">
       <div class="marquee-track">
-        <span>🟢 MONTRA WIFE HAT ($MWH)</span>
-        <span>🧶 THE BEANIE STAYS ON</span>
+        <span>🩵 MONTRA WIFE HAT ($MWH)</span>
+        <span>🧶 THE MINT BEANIE STAYS ON</span>
         <span>⚡ 0% BUY / SELL TAX</span>
         <span>🌐 MWH.LAT</span>
-        <span>🚀 NO PRESALE &bull; NO VCs</span>
-        <span>🟢 MONTRA WIFE HAT ($MWH)</span>
-        <span>🧶 THE BEANIE STAYS ON</span>
+        <span>💎 HYPERLIQUID ENERGY</span>
+        <span>🩵 MONTRA WIFE HAT ($MWH)</span>
+        <span>🧶 THE MINT BEANIE STAYS ON</span>
         <span>⚡ 0% BUY / SELL TAX</span>
         <span>🌐 MWH.LAT</span>
-        <span>🚀 NO PRESALE &bull; NO VCs</span>
+        <span>💎 HYPERLIQUID ENERGY</span>
       </div>
     </div>
 
@@ -164,27 +173,27 @@
         </div>
 
         <div class="lore-grid">
-          <article class="card card-green">
-            <div class="card-icon">🟢</div>
-            <h3>Built-In Green Candle</h3>
+          <article class="card card-glow">
+            <div class="card-icon">🩵</div>
+            <h3>Hyperliquid Aesthetic</h3>
             <p>
-              Most coins beg for green candles. We literally made vivid green our entire canvas and slapped a brown beanie right on top.
+              Deep dark teal meets electric mint knitwear. Clean, sharp, and built to stand out on every chart and timeline.
             </p>
           </article>
 
-          <article class="card card-white">
+          <article class="card">
             <div class="card-icon">🧶</div>
-            <h3>Clean &amp; Unapologetic</h3>
+            <h3>No Bloat, Pure Meme</h3>
             <p>
-              No fake AI roadmaps. No bloated buzzwords. Just an unmistakable mark in a warm ribbed knit hat built to dominate timelines.
+              No fake AI promises or bloated whitepapers. Just an iconic emblem wearing a mint beanie and community conviction.
             </p>
           </article>
 
-          <article class="card card-brown">
-            <div class="card-icon">🔥</div>
-            <h3>100% Fair Community</h3>
+          <article class="card">
+            <div class="card-icon">⚡</div>
+            <h3>0% Friction Trading</h3>
             <p>
-              Zero buy/sell taxes, transparent supply, and pure meme energy powered by holders who know the hat never comes off.
+              Zero buy tax, zero sell tax, transparent distribution, and instant community vibes centered around <strong>mwh.lat</strong>.
             </p>
           </article>
         </div>
@@ -196,8 +205,8 @@
       <div class="container">
         <div class="section-header">
           <span class="section-tag">TOKENOMICS</span>
-          <h2>Clean Numbers, Tight Knit</h2>
-          <p>Simple distribution built for smooth trading and maximum meme velocity.</p>
+          <h2>Liquid &amp; Transparent</h2>
+          <p>Clean allocation built for smooth order-flow and community momentum.</p>
         </div>
 
         <div class="tokenomics-grid">
@@ -210,7 +219,7 @@
             </div>
             <ul class="legend">
               <li><span class="dot dot-1"></span> 90% Liquidity Pool (Burned)</li>
-              <li><span class="dot dot-2"></span> 5% CEX &amp; Marketing</li>
+              <li><span class="dot dot-2"></span> 5% CEX &amp; Viral Marketing</li>
               <li><span class="dot dot-3"></span> 5% Community Raids &amp; Memes</li>
             </ul>
           </div>
@@ -248,20 +257,20 @@
         <div class="steps-grid">
           <div class="card step-card">
             <span class="step-num">01</span>
-            <h3>Create a Wallet</h3>
-            <p>Download Phantom, Solflare, or MetaMask on mobile or desktop and safely store your seed phrase.</p>
+            <h3>Setup Wallet</h3>
+            <p>Install Rabby, MetaMask, or Phantom depending on your chain and secure your recovery phrase.</p>
           </div>
 
           <div class="card step-card">
             <span class="step-num">02</span>
-            <h3>Load Gas</h3>
-            <p>Send native tokens (SOL / ETH / BASE) from an exchange or bridge directly to your wallet.</p>
+            <h3>Bridge or Fund</h3>
+            <p>Load native gas or USDC/ETH/SOL onto your wallet ready for instant swapping.</p>
           </div>
 
           <div class="card step-card">
             <span class="step-num">03</span>
             <h3>Swap for $MWH</h3>
-            <p>Paste the verified Contract Address from <strong>mwh.lat</strong> into your favorite DEX and swap!</p>
+            <p>Copy the official Contract Address from <strong>mwh.lat</strong>, paste it into the DEX, and confirm swap.</p>
           </div>
         </div>
       </div>
@@ -272,34 +281,34 @@
       <div class="container">
         <div class="section-header">
           <span class="section-tag">ROADMAP</span>
-          <h2>Stitched For The Moon</h2>
+          <h2>Mint Knit Trajectory</h2>
         </div>
 
         <div class="roadmap-grid">
           <div class="card phase-card">
-            <span class="phase-badge">Phase 1: Cast On</span>
+            <span class="phase-badge">Phase 1: Genesis Mint</span>
             <ul>
-              <li>✅ mwh.lat Launch &amp; Branding</li>
+              <li>✅ mwh.lat &amp; Hyper Mint Identity</li>
               <li>✅ Fair Launch &amp; LP Burn</li>
               <li>✅ First 1,000 Beanie Holders</li>
             </ul>
           </div>
 
           <div class="card phase-card">
-            <span class="phase-badge">Phase 2: Rib Stitch</span>
+            <span class="phase-badge">Phase 2: Deep Liquidity</span>
             <ul>
               <li>🔄 DexScreener, CG &amp; CMC</li>
-              <li>🔄 Community Sticker &amp; PFP Pack</li>
-              <li>🔄 Non-stop X &amp; Telegram Raids</li>
+              <li>🔄 PFP &amp; Sticker Pack Drops</li>
+              <li>🔄 Global X &amp; Telegram Raids</li>
             </ul>
           </div>
 
           <div class="card phase-card">
-            <span class="phase-badge">Phase 3: Full Knit</span>
+            <span class="phase-badge">Phase 3: Full Send</span>
             <ul>
-              <li>🟢 Tier-1 &amp; Tier-2 CEX Listings</li>
-              <li>🧶 Limited Brown Beanie Merch</li>
-              <li>🚀 Green Candles Everywhere</li>
+              <li>🩵 Major CEX &amp; Perp Outreach</li>
+              <li>🧶 Limited Mint Beanie Merch</li>
+              <li>🚀 Unstoppable Meme Velocity</li>
             </ul>
           </div>
         </div>
@@ -317,11 +326,11 @@
         <div class="faq-list">
           <details class="faq-item" open>
             <summary>What is Montra Wife Hat ($MWH)?</summary>
-            <p>$MWH is a pure community meme coin combining crisp minimalist branding with iconic knit-beanie culture.</p>
+            <p>$MWH is a community meme coin combining sharp Hyperliquid-inspired obsidian &amp; mint aesthetics with knit-beanie culture.</p>
           </details>
           <details class="faq-item">
             <summary>Is there any buy or sell tax?</summary>
-            <p>Nope. 0% buy tax and 0% sell tax.</p>
+            <p>Zero. 0% buy tax and 0% sell tax.</p>
           </details>
           <details class="faq-item">
             <summary>What is the official website?</summary>
@@ -336,7 +345,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img src="assets/mwh-logo.jpg" alt="$MWH" class="footer-logo" />
+        <img src="assets/mwh-logo.png" alt="$MWH" class="footer-logo" />
         <strong data-coin-name>Montra Wife Hat</strong>
       </div>
 

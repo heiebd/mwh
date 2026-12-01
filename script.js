@@ -16,10 +16,10 @@ const COIN_CONFIG = {
 };
 
 const HAT_LEVELS = [
-  { min: 0, rank: "Vibe: Fresh Knit", quote: '"Green background, brown beanie, white mark. Keep it simple."' },
-  { min: 5, rank: "Vibe: Green Candle 🟢", quote: '"The knit energy is rising fast!"' },
-  { min: 15, rank: "Vibe: Beanie Maxi 🧶", quote: '"Zero utility. Maximum knitwear alpha."' },
-  { min: 30, rank: "Vibe: Giga Montra Hat 👑", quote: '"Certified mwh.lat Whale. Never take it off."' },
+  { min: 0, rank: "Vibe: Fresh Mint", quote: '"Obsidian depth, mint knit, white mark. Pure liquidity."' },
+  { min: 5, rank: "Vibe: Liquid Orderbook 🩵", quote: '"The mint knit energy is building!"' },
+  { min: 15, rank: "Vibe: Beanie Maxi 🧶", quote: '"Zero friction. Maximum Hyperliquid aesthetic."' },
+  { min: 30, rank: "Vibe: Giga Montra Whale 👑", quote: '"Certified mwh.lat Whale. The hat stays on."' },
 ];
 
 function applyCoinConfig() {
@@ -54,8 +54,8 @@ function spawnConfetti(originX, originY, count = 18) {
   const container = document.getElementById("confetti-container");
   if (!container) return;
 
-  // Confetti palette directly matching mwh-logo.jpg (Green, Brown, White, Mint)
-  const colors = ["#1CA41C", "#6B4226", "#FFFFFF", "#C7F2C4", "#3F2315"];
+  // Confetti palette matching Hyperliquid Mint + Obsidian + White
+  const colors = ["#97FCE4", "#50D2C1", "#FFFFFF", "#68AB97", "#113533"];
   for (let i = 0; i < count; i++) {
     const piece = document.createElement("span");
     piece.className = "confetti-piece";
@@ -81,7 +81,7 @@ function initCopyContract() {
   copyBtn.addEventListener("click", async (e) => {
     try {
       await navigator.clipboard.writeText(COIN_CONFIG.contractAddress);
-      showToast(`Copied ${COIN_CONFIG.ticker} Contract! 🟢`);
+      showToast(`Copied ${COIN_CONFIG.ticker} Contract! 🩵`);
       const rect = e.currentTarget.getBoundingClientRect();
       spawnConfetti(rect.left + rect.width / 2, rect.top + rect.height / 2, 20);
     } catch {
